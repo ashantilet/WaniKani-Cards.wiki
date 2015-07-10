@@ -13,6 +13,7 @@ target audience is users of WaniKani, to be used on the go when one doesn't have
 # External Services
 
 WaniKani API
+
 # Screens
 # View/View Controllers/Classes
 # Data Models
