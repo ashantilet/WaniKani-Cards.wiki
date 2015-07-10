@@ -21,7 +21,9 @@ Clear
 # External Services
 
 https://icons8.com/
+
 WaniKani Media pack
+
 WaniKani API
 
 # Screens
