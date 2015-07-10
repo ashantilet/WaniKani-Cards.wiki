@@ -14,7 +14,9 @@ WaniKani's largest age group appears to be 20-24, followed by 25-29 and 15-19
 ## Experience 
 
 Memrise
+
 Duolingo
+
 Clear
 
 ## Technical
