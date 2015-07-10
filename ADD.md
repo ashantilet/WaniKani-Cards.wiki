@@ -8,10 +8,20 @@ unnamed app is a flashcard app that utilizes the WaniKani API to help users prac
 
 target audience is users of WaniKani, to be used on the go when one doesn't have access to the WaniKani web app. 
 
+WaniKani's largest age group appears to be 20-24, followed by 25-29 and 15-19
+40% female 53% male
+
 ## Experience 
+
+Memrise
+Duolingo
+Clear
+
 ## Technical
 # External Services
 
+https://icons8.com/
+WaniKani Media pack
 WaniKani API
 
 # Screens
