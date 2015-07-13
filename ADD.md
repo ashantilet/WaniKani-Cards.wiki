@@ -29,6 +29,15 @@ WaniKani Media pack
 WaniKani API
 
 # Screens
+
+Profile - shows name, gravatar, level, about, lessons & reviews available
+
+Pre-session Settings - select radical/kanji/vocab/burned kanji/burned vocab
+
+Flashcard Session - display character,take user input and compare with reading/meaning and user synonyms
+
+General Settings
+
 # View/View Controllers/Classes
 # Data Models
 ## MVP Milestones
