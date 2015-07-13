@@ -30,13 +30,13 @@ WaniKani API
 
 # Screens
 
-Profile - shows name, gravatar, level, about, lessons & reviews available
+_Profile_ - shows name, gravatar, level, about, lessons & reviews available
 
-Pre-session Settings - select radical/kanji/vocab/burned kanji/burned vocab
+_Pre-session Settings_ - select radical/kanji/vocab/burned kanji/burned vocab
 
-Flashcard Session - display character,take user input and compare with reading/meaning and user synonyms
+_Flashcard Session_ - display character,take user input and compare with reading/meaning and user synonyms
 
-General Settings
+_General Settings_
 
 # View/View Controllers/Classes
 # Data Models
